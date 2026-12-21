@@ -4,7 +4,7 @@ Modern Rails starter with PostgreSQL, Hotwire, esbuild, Tailwind CSS, Devise, Tr
 
 ## Stack
 
-- Ruby 4.0.6
+- Ruby 4.0.10
 - Rails `~> 8.1.3` (currently 8.1.3.1)
 - PostgreSQL 14+
 - Node.js 24.14.0 and pnpm 12.4.1

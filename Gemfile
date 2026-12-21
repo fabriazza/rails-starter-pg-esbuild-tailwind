@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "4.0.6"
+ruby "4.0.10"
 
 gem "rails", "~> 8.1.4"
 gem "pg", "~> 1.7"
